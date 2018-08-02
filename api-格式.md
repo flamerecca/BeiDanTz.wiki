@@ -4,7 +4,9 @@ jwt 認證
 # 問題
 
 ## 請求問題
-api 端點：`http:xx/api/getQuestion`
+api 端點：`http:xx/api/question`
+
+method: GET
 
 ## 回傳問題
 回傳問題格式：
@@ -36,7 +38,9 @@ api 端點：`http:xx/api/getQuestion`
 
 ## 回傳答案
 
-api 端點：`http:xx/api/setAnswer`
+api 端點：`http:xx/api/answer`
+
+method: POST
 
 回傳格式：
 

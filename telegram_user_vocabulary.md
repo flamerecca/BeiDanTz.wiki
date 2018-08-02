@@ -3,10 +3,13 @@
 # 欄位名稱
 
 * id
-* telegram_id
+* telegram_user_id
+* vocabulary_id
+* review_date
+* easiest_factor
+* continuing_correct_times
 * created_at
 * updated_at
-* deleted_at
 
 # 索引
 
@@ -14,4 +17,4 @@
   * `id`
 
 # 對應 ER model
-`TelegramUser`
+無
